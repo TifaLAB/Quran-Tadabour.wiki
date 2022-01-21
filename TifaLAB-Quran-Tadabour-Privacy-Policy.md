@@ -10,4 +10,4 @@ I have not programmed this app to collect any personally identifiable informatio
 <p>If you have any questions about this Privacy Policy, You can contact us:</p>
 <ul>
 <li>By email: tifalabcustomersupp@gmail.com</li>
-</ul>````
+</ul>
